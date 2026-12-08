@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#6b160f">
+  <title>Wedding Invitation | With Love</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="petals" aria-hidden="true"></div>
+  <main>
+    <section class="intro" id="intro">
+      <div class="temple-mark">ॐ</div>
+      <p class="eyebrow">A BLESSING OF LOVE</p>
+      <h1>You are invited</h1>
+      <p class="intro-copy">A beautiful new beginning awaits.<br>Open the doors to share our joy.</p>
+      <button class="open-button" id="openInvite">OPEN INVITATION <span>✦</span></button>
+      <p class="small-note">Tap to reveal the invitation</p>
+      <div class="doors" aria-hidden="true">
+        <div class="door door-left"><span class="door-detail">✺</span></div>
+        <div class="door door-right"><span class="door-detail">✺</span></div>
+      </div>
+    </section>
+
+    <section class="invitation hidden" id="invitation">
+      <div class="top-ornament">❧ ✦ ❧</div>
+      <p class="eyebrow">WITH THE BLESSINGS OF THE ALMIGHTY</p>
+      <h2 class="invite-title">Wedding Invitation</h2>
+      <p class="subline">Together with our families,</p>
+      <p class="names"><span id="brideName">Bride Name</span><i>&</i><span id="groomName">Groom Name</span></p>
+      <p class="invite-text">joyfully invite you to celebrate the beginning of our forever.</p>
+      <div class="divider"><span>✦</span></div>
+      <div class="event">
+        <p class="eyebrow">THE WEDDING CEREMONY</p>
+        <p class="date" id="weddingDate">DD · MONTH · YYYY</p>
+        <p class="time" id="weddingTime">At 7:00 PM onwards</p>
+        <p class="venue" id="venue">Your Wedding Venue<br>City, State</p>
+      </div>
+      <div class="blessing">“Two hearts, one journey, a lifetime of memories.”</div>
+      <div class="actions">
+        <a class="action-button" id="mapLink" href="https://maps.google.com/" target="_blank" rel="noopener">VIEW LOCATION ↗</a>
+        <button class="action-button secondary" id="musicButton" type="button">♫ PLAY MUSIC</button>
+      </div>
+      <p class="footer-note">Your presence will make our day even more special.</p>
+      <p class="top-ornament bottom-ornament">❧ ✦ ❧</p>
+    </section>
+  </main>
+  <audio id="weddingMusic" loop preload="none">
+    <source src="music.mp3" type="audio/mpeg">
+  </audio>
+  <script src="script.js"></script>
+</body>
+</html>

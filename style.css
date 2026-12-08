@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+:root{--wine:#6b160f;--deep:#310c0b;--gold:#d9b56d;--cream:#fff5df;--ink:#4b2019}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;color:var(--cream);font-family:'Cormorant Garamond',serif;background:radial-gradient(ellipse at 50% 15%,#9b3a20 0,#65190f 42%,#260908 100%);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:12px;border:1px solid rgba(224,190,119,.45);pointer-events:none;z-index:5}
+main{width:100%;min-height:100vh}
+.intro{position:relative;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:35px 22px 270px;overflow:hidden}
+.temple-mark{width:64px;height:64px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:34px;margin-bottom:18px;box-shadow:0 0 35px #d9b56d22}
+.eyebrow{font-family:Arial,sans-serif;letter-spacing:.22em;font-size:10px;color:var(--gold);margin:0 0 13px}
+h1{font-family:'Playfair Display',serif;font-size:clamp(42px,8vw,76px);font-weight:500;margin:0 0 12px}
+.intro-copy{font-size:20px;line-height:1.5;color:#f5dfbd;margin:0 0 22px}
+.open-button,.action-button{border:1px solid var(--gold);background:linear-gradient(135deg,#e7c985,#b9873f);color:#43110c;padding:14px 25px;letter-spacing:.13em;font:600 11px Arial,sans-serif;cursor:pointer;text-decoration:none;transition:.25s}
+.open-button:hover,.action-button:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.open-button span{margin-left:12px}
+.small-note{font-size:13px;color:#d8b78d;margin-top:12px}
+.doors{position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:min(620px,94vw);height:250px;display:flex;perspective:1000px;filter:drop-shadow(0 -10px 35px #16060488)}
+.door{width:50%;height:100%;background:repeating-linear-gradient(90deg,#4a100b 0 12px,#6e1b11 13px 17px,#4a100b 18px 28px);border:7px double #c69a53;display:grid;place-items:center;position:relative;transition:transform 1.8s cubic-bezier(.2,.8,.2,1);transform-style:preserve-3d}
+.door:before{content:"";position:absolute;inset:13px;border:1px solid #d4ad68}
+.door:after{content:"";position:absolute;inset:28px 22px;border:2px solid #bd8b48;border-radius:48% 48% 8px 8px}
+.door-left{transform-origin:left center;border-right:3px solid #d5ad68}
+.door-right{transform-origin:right center;border-left:3px solid #d5ad68}
+.door-detail{z-index:1;color:#e7c985;font-size:45px}
+.opened .door-left{transform:rotateY(-105deg)}
+.opened .door-right{transform:rotateY(105deg)}
+.invitation{max-width:760px;margin:0 auto;padding:75px 28px 65px;text-align:center;min-height:100vh;animation:rise .9s ease both}
+.hidden{display:none}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+.top-ornament{font-size:27px;color:var(--gold);margin-bottom:28px}
+.invite-title{font:500 clamp(34px,7vw,55px) 'Playfair Display',serif;margin:0 0 17px;color:#fff0d1}
+.subline{font-size:20px;color:#f0d8b1}
+.names{display:flex;justify-content:center;align-items:center;gap:18px;flex-wrap:wrap;font:500 clamp(34px,7vw,58px) 'Playfair Display',serif;color:var(--gold);margin:24px 0}
+.names i{font:italic 28px 'Cormorant Garamond',serif;color:#fff0d1}
+.invite-text{font-size:21px;line-height:1.5;max-width:500px;margin:0 auto;color:#f5e3c8}
+.divider{display:flex;align-items:center;gap:16px;max-width:260px;margin:34px auto;color:var(--gold)}
+.divider:before,.divider:after{content:"";height:1px;background:#d9b56d77;flex:1}
+.event{border:1px solid #d9b56d77;padding:27px 20px;margin:0 auto;max-width:470px;background:#300c0b44}
+.date{font:500 clamp(25px,5vw,37px) 'Playfair Display',serif;color:var(--gold);margin:12px 0}
+.time,.venue{font-size:20px;line-height:1.5;margin:8px 0;color:#f6e6ce}
+.blessing{font-style:italic;font-size:21px;color:#e9c98d;margin:32px 0}
+.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.action-button{display:inline-block}
+.secondary{background:transparent;color:var(--gold)}
+.footer-note{font-size:17px;color:#e8cfaa;margin-top:32px}
+.bottom-ornament{margin:35px 0 0}
+@media(max-width:520px){.intro{padding-bottom:220px}.doors{height:205px}.door{border-width:5px}.invitation{padding-top:55px}.names{gap:10px}}
